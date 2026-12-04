@@ -89,9 +89,6 @@ module tb6;
     end
 endmodule
 ```
-
-
-
 ## Operation / Truth Table
 
 Register contents after each active clock edge (sin sequence = 1, 0, 1, 1)
@@ -148,8 +145,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
-
-
+<img width="1920" height="1030" alt="Screenshot 2026-11-30 111113" src="https://github.com/user-attachments/assets/00741240-f3cf-4e2d-9018-08c6def696ff" />
 
 ## Viva-Voce Questions
 
